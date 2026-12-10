@@ -20,11 +20,20 @@ How to fill this in
 **`git log --oneline` after step 1:**
 
 ```text
-TODO
+35a7dda feat(events): add git practice workshop
+2863a8a fix(events): correct the hackathon title
+ac40a50 Initial commit
 ```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+**Difference between git diff and git diff --staged**
+
+- `git diff` displays changes made to files that have not yet been staged using `git add`.
+- `git diff --staged` displays changes that have been staged and are ready to be committed.
+
+**Step 1 verification:**
+- All four checks passed using `./scripts/check.sh step1`.
+- The `.env` file is ignored by Git and was never committed.
 
 ## Step 2 · A commit hook the whole team shares
 
