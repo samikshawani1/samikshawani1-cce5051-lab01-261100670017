@@ -14,6 +14,12 @@ def show(events):
         print(f"{day}: {title}")
 
 
+def count(events):
+    return len(events)
+
+
 if __name__ == "__main__":
     print("Campus events this week")
     show(EVENTS)
+    print(f"{count(EVENTS)} events")
+
