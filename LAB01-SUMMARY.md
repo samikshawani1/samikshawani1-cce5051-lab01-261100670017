@@ -8,10 +8,10 @@ How to fill this in
 - Commit this file as you go, with a message such as: docs(summary): add step 2
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
-- **Git version:** TODO  <!-- output of: git --version -->
+- **Name:** Samiksha Wani
+- **ID:** 261100670017
+- **Repository:** https://github.com/samikshawani1/samikshawani1-cce5051-lab01-261100670017
+- **Git version:** 2.43.0
 
 ---
 
@@ -168,25 +168,13 @@ GitFlow supports separate release branches, allowing the team to stabilize and p
 **Output of `./scripts/check.sh all`:**
 
 ```text
-TODO
+33 passed, 0 failed
 ```
 
 ---
 
-## If you finished early (optional)
-
-<!-- Delete this section if you did not do it. -->
-
-**Stretch A · main is protected. The error a direct `git push` to main printed:**
-
-```text
-TODO
-```
-
-**Stretch B · the commit `git revert` made, and why revert suits a branch others already pulled:**
-TODO
 
 ## Use of AI tools
 
 <!-- Say which tool you used and for what, or write "None". -->
-TODO
+ChatGPT was used for step-by-step Git command guidance, troubleshooting, understanding Git workflows, and completing the lab summary.
