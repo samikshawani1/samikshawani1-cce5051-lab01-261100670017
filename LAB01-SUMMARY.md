@@ -66,23 +66,42 @@ This tells Git to use the shared hooks stored in the repository's .githooks dire
 **The error `git push` printed when it was rejected:**
 
 ```text
-TODO
+! [rejected] main -> main (fetch first)
+error: failed to push some refs
+hint: Updates were rejected because the remote contains work that you do not have locally.
+hint: This is usually caused by another repository pushing to the same ref.
+hint: If you want to integrate the remote changes, use 'git pull' before pushing again.
 ```
 
 **The conflict as Git left it in `events.py` (with the marker lines):**
 
 ```text
-TODO
+<<<<<<< HEAD
+("Thu", "Placement talk"),
+=======
+("Wed", "Placement talk, 10 am, Room 101"),
+>>>>>>> b4f3219...
 ```
 
 **`git log --oneline --graph -5` after you pushed the merge:**
 
 ```text
-TODO
+|\  
+| * b4f3219 feat(events): add time and room for the placement talk
+* | 1054289 feat(events): add cloud club meetup time
+|/  
+* c49e78f docs(summary): add step 2
+* 8ac1a9c build: share git hooks with the team
 ```
 
 **In your own words: why was your push rejected, and why did `git pull` stop with a conflict instead of merging on its own?**
-TODO
+My push was rejected because my teammate had already pushed a new commit to the remote main branch, which was not present in my local repository. Git rejected my push to prevent overwriting the teammate's changes.
+
+When I executed `git pull`, Git downloaded the remote changes but could not automatically merge them because both my teammate and I had modified the same line in events.py.
+
+Git could not decide which version to keep, so it created a merge conflict. I manually resolved the conflict by combining the required changes, staged the resolved file using git add, and completed the merge using git commit.
+
+Finally, I pushed the merged changes to GitHub successfully.
 
 ## Step 4 · A pull request
 
