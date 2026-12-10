@@ -105,14 +105,30 @@ Finally, I pushed the merged changes to GitHub successfully.
 
 ## Step 4 · A pull request
 
-**Link to your merged pull request:** TODO
+**Link to your merged pull request:** https://github.com/samikshawani1/samikshawani1-cce5051-lab01-261100670017/pull/1
 
-**Who reviewed it, and what did they ask for?** TODO
+**Who reviewed it, and what did they ask for?** I reviewed my own Pull Request because I was working individually. The review comment requested me to add a docstring explaining what the count() function returns. I addressed the feedback by adding the docstring:
+
+"""Return the number of events."""
+
+I replied to the comment and resolved the review conversation.
 
 **`git log --oneline --graph -5` on main after `git pull`:**
 
 ```text
-TODO
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+Already up to date.
+*   b82b4e5 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from samikshawani1/feature/count
+|\  
+| * 889a66e docs(events): explain what count returns
+| * 18db3fb feat(events): show how many events there are
+|/  
+* 47b7727 docs(summary): add step 3
+*   4cf1ab5 Merge branch 'main' of https://github.com/sam
+ikshawani1/samikshawani1-cce5051-lab01-261100670017
+|\  
+(END)
 ```
 
 ## Step 5 · A release, and which workflow you used
@@ -120,14 +136,32 @@ TODO
 **`git show v1.0.0 --stat` (first 12 lines are enough):**
 
 ```text
-TODO
+tag v1.0.0
+Tagger: samikshawani1 <samikshawani1@gmail.com>
+Date:   Thu Dec 10 16:26:09 2026 +0000
+
+Release 1.0.0
+
+commit b82b4e5792e71fedcccb4eccc251c37fa4892daa (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD)
+Merge: 47b7727 889a66e
+Author: Samiksha Wani <samikshawani1@gmail.com>
+Date:   Thu Dec 10 21:51:13 2026 +0530
+
+    Merge pull request #1 from samikshawani1/feature/count
 ```
 
 **Which workflow did this repository follow today: trunk-based development, GitHub flow or GitFlow? Give two facts from your history that show it.**
-TODO
+This repository followed GitHub Flow.
+
+Two facts from the Git history that support this are:
+
+1. A separate feature branch, `feature/count`, was created to develop the event-counting functionality.
+2. A Pull Request (#1) was created, reviewed, updated, and then merged into the main branch.
 
 **A team ships a desktop app once every three months, and shops keep using old versions for a year. Which workflow would you choose for them, and why?**
-TODO
+I would choose GitFlow because the desktop application has scheduled releases every three months, and users continue using older versions for a year.
+
+GitFlow supports separate release branches, allowing the team to stabilize and prepare a new release while continuing to maintain older versions. Hotfix branches can also be used to fix bugs in versions that are already released without disturbing ongoing development.
 
 ## Step 6 · Self-check
 
