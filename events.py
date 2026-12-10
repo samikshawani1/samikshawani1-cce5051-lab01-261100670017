@@ -4,7 +4,7 @@ EVENTS = [
     ("Mon", "Cloud club meetup"),
     ("Wed", "Placement talk"),
     ("Fri", "Hackathon kick-off"),
-    ("Sat", "Git Practice Workshop"),
+    ("Sat", "Open source sprint"),
 ]
 
 
