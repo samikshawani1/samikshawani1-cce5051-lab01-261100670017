@@ -41,20 +41,26 @@ ac40a50 Initial commit
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` |Rejected – invalid format |
+| `Feat: add an event` |Rejected – uppercase type |
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` |  |Rejected – exceeds 72 characters
+| `fix(events): sort events by day` | 	Accepted |
 
 **`git ls-files -s .githooks`:**
 
 ```text
-TODO
+100755 f1845b48b1ed39d203cf47119175dd655679eb40 0       .githooks/commit-msg
+100755 2ad641e26e77b20a649455db5cb4717afbd69cfb 0       .githooks/pre-commit
 ```
 
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
-TODO
+Git tracks the hook files in the .githooks directory, but it does not automatically configure Git to execute them. Each teammate must configure the hooks path locally after cloning the repository.
 
+The command they need to run is:
+
+git config core.hooksPath .githooks
+
+This tells Git to use the shared hooks stored in the repository's .githooks directory.
 ## Step 3 · A teammate pushes first
 
 **The error `git push` printed when it was rejected:**
