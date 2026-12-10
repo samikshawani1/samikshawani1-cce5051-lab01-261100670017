@@ -15,6 +15,7 @@ def show(events):
 
 
 def count(events):
+    """Return the number of events."""
     return len(events)
 
 
